@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SmartQuiz</title>
+    <link rel="stylesheet" href="question.css" />
+  </head>
+  <body>
+    <div class="container" id="container">
+      <h1>SmartQuiz</h1>
+      <div id="loader" style="display: none;">Loading...</div>
+      <div class="subtitle">
+        <h3 id="h3Id">Question 1 of 5</h3>
+        <input type="range" min="0" max="5" id="slider" value="0" disabled />
+      </div>
+      <div class="questions" id="quiz-container"></div>
+      <button class="btn" id="next">Next Question</button>
+    </div>
+    <div id="container2">
+      <div id="score">
+        <h1 id="remarks" style="color: #d29f4c">Very Nice</h1>
+        <h1 id="H1score">🥳You Scored 4 out of 5</h1>
+        <a href="question.html" id="button1">Restart Quiz</a>
+        <a href="startScreen.html" id="button2">Go to Home</a>
+      </div>
+    </div>
+    <script type="module" src="question.js" defer></script>
+  </body>
+</html>
